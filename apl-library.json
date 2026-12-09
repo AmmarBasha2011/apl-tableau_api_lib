@@ -1,20 +1,20 @@
 {
-  "name": "tableau_api_lib",
-  "package": "tableau-api-lib",
-  "version": "1.0.0",
-  "title": "مكتبة tableau_api_lib — مكتبة tableau_api_lib للغة APL للغة APL",
-  "description": "مكتبة tableau_api_lib للغة APL. كلمات عربية للغة APL تلف حزمة tableau_api_lib.",
-  "entry": "tableau_api_lib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tableau-api-lib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tableau_api_lib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tableau_api_lib"
+ "name": "tableau_api_lib",
+ "package": "tableau-api-lib",
+ "version": "1.0.0",
+ "title": "مكتبة tableau_api_lib للغة APL",
+ "description": "مكتبة tableau_api_lib للغة APL. كلمات عربية للغة APL تلف حزمة tableau_api_lib.",
+ "entry": "tableau_api_lib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tableau-api-lib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tableau_api_lib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tableau_api_lib"
 }
